@@ -1,0 +1,8 @@
+services:
+  shogi-game:
+    build: .
+    container_name: shogi-core
+    stdin_open: true # NOTE: Allows interaction (input)
+    tty: true        # NOTE: Allows colors and proper formatting
+    environment:
+      - TERM=xterm-256color
